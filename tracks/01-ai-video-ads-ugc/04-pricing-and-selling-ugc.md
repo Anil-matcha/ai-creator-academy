@@ -82,6 +82,7 @@ Reusable template(s) this module produces — fill these in and reuse them on re
 
 - [`templates/outreach-template.md`](templates/outreach-template.md) — cold outreach message template for pitching project-based work.
 - [`templates/retainer-proposal-template.md`](templates/retainer-proposal-template.md) — a fill-in retainer pitch structure.
+- [`templates/video-generation-budget-worksheet.md`](templates/video-generation-budget-worksheet.md) — estimate draft and rerender costs before quoting a batch.
 
 ---
 
