@@ -97,6 +97,14 @@ Stripe Billing is the industry standard for managing monthly design subscription
 
 ---
 
+### A one-poster paid pilot for a local café
+
+Start with a product photo the owner has permission to share. Agree on one portrait menu poster, the print dimensions, one revision, and a delivery date. Ask who can approve product wording and prices. Leave space for price text during generation, then typeset the approved price manually. Compare the product, package and logo with the reference before handing over print and editable files.
+
+If the owner wants to try making a draft, share a single-task workspace with a small trial budget. Ask where they paused if they never created a draft. If the draft cannot be printed, record the failed acceptance check and fix that one issue before offering extra variants. Log the sample credit, revision time, and production time before setting the next quote.
+
+Use the [one-poster trial checklist](templates/menu-poster-trial-checklist.md) during the handoff. A [Chinese illustrated workflow](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx) by the example platform shows the trial and a clearly labeled sample checkout.
+
 ## Exercises
 
 1. **Easy:** Customize the [`templates/productized-service-offer.md`](templates/productized-service-offer.md) pricing structure to align with a niche category (e.g. luxury watches or pet supplies).
